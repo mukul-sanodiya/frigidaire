@@ -11,6 +11,7 @@ public class CartPageAction_FSUS {
     public boolean isOrderSummaryTextVisibleAndCorrect(String expectedText) {
         WebElementUtil.isDisplayed(cartPage_Locator.orderSummaryText);
         String actualText =  WebElementUtil.getText(cartPage_Locator.orderSummaryText).trim();
+
         return actualText.toLowerCase().contains(expectedText.toLowerCase());
     }
 
