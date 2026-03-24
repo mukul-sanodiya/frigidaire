@@ -1,0 +1,66 @@
+target/
+test-output/
+*.log
+
+# Media and large files
+videos/
+screenshots/
+
+
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+videos/
+screenshots/
+
+### IntelliJ IDEA ###
+.idea/
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+.idea/workspace.xml
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+Thumbs.db
+
+# Ignore screenshots and videos
+screenshots/
+videos/
+
+# Ignore IntelliJ workspace and shelf files
+.idea/workspace.xml
+.idea/shelf/
+
+# Ignore resource files if you don't want to push them
+src/main/resources/
+
+# Ignore test reports and output folders
+test-output/
