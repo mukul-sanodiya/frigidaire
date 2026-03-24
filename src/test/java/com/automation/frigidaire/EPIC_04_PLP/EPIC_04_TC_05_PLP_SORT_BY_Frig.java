@@ -19,6 +19,8 @@ public class EPIC_04_TC_05_PLP_SORT_BY_Frig extends BaseTest {
     public void navigateToFrenchDoorRefrigerators(String webSite, String prodCategory, String subProdCategory) throws InterruptedException {
         homePage.navigateToHomePage();
         Assert.assertTrue(homePage.isHomePageLoaded(), "The Frigidaire home page did not load correctly.");
+
+
         productCategoryPageActionsFrig.clickOnProductMenu(webSite, "Kitchen");
         productCategoryPageActionsFrig.clickOnProductMenu(webSite, "French Door");
         PLPProductItemsPageActionsFrig.closeEmailPopUp();
